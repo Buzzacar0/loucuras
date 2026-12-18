@@ -1,0 +1,14 @@
+LOUCURAS - addon do Buzzacaro Menu para GTA VI (Xbox 1.0.2.1, Vodka + ViceHook)
+5 modos malucos para o GTA VI: OVNI, lança-chamas, C4 instantâneo, raio de abdução e chuva de meteoros.
+
+PRECISA DE
+- GTA VI 1.0.2.1 no PC com Vodka
+- ViceHook (ViceHook.dll na pasta mods)
+- Buzzacaro Menu (Kerosene.asi na pasta mods): https://github.com/Buzzacar0/buzzacaro-menu
+
+INSTALAR
+1. Copie Loucuras.asi para a pasta mods do jogo, ao lado do Kerosene.asi.
+2. Abra o jogo (ou aperte Insert com ele aberto). Menu: F4 > Addons.
+
+Teclas, opcoes e creditos: https://github.com/Buzzacar0/loucuras
+Problemas: veja o ViceHook.log na pasta mods.
